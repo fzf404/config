@@ -14,11 +14,12 @@
   "editor.inlineSuggest.enabled": true, // 内链建议
   "editor.fontFamily": "JetBrains Mono", // 字体名称
   "editor.cursorSmoothCaretAnimation": "on", // 平滑光标
-  "window.customTitleBarVisibility": "never", // 标题栏
+  "window.customTitleBarVisibility": "never", // 隐藏标题栏
   // 文件浏览器
   "explorer.confirmDelete": false, // 确认删除
   "explorer.compactFolders": false, // 自动折叠
   "explorer.confirmDragAndDrop": false, // 确认移动
+  "explorer.confirmPasteNative": false, // 确认粘贴
   "security.workspace.trust.untrustedFiles": "open", // 信任文件
   // 终端
   "terminal.integrated.fontSize": 12, // 字体大小
@@ -53,10 +54,7 @@
   },
   // 代码运行
   "code-runner.runInTerminal": true,
-  "code-runner.executorMapByGlob": {
-    "*.md": "cd $dir && zhlint --fix $fileName"
-  },
   // 文件折叠
-  "explorer.fileNesting.enabled": true,
-  "explorer.fileNesting.expand": false
+  "explorer.fileNesting.expand": false,
+  "explorer.fileNesting.enabled": true
 }

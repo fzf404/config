@@ -107,6 +107,13 @@ function ghbot --argument owner
     gh search prs --owner $owner is:open archived:false label:dependencies --json url --jq ".[].url" | xargs -I URL bash -c 'echo "Approving & Merging: URL" && gh pr review --approve URL && gh pr merge --squash --auto URL'
 end
 
+# pnpm
+set -gx PNPM_HOME /Users/fzf404/Library/pnpm
+if not string match -q -- $PNPM_HOME $PATH
+    set -gx PATH "$PNPM_HOME" $PATH
+end
+# pnpm end
+
 # >>> conda initialize >>>
 # !! Contents within this block are managed by 'conda init' !!
 if test -f /opt/homebrew/Caskroom/miniconda/base/bin/conda
@@ -119,11 +126,3 @@ else
     end
 end
 # <<< conda initialize <<<
-
-
-# pnpm
-set -gx PNPM_HOME /Users/fzf404/Library/pnpm
-if not string match -q -- $PNPM_HOME $PATH
-    set -gx PATH "$PNPM_HOME" $PATH
-end
-# pnpm end
