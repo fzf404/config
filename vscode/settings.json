@@ -7,7 +7,7 @@
   "workbench.sideBar.location": "right", // 侧边栏位置
   "workbench.colorTheme": "Ayu Dark", // 颜色主题
   "workbench.preferredDarkColorTheme": "Ayu Dark", // 深色主题
-  "workbench.preferredLightColorTheme": "Ayu Light Bordered", // 浅色主题
+  "workbench.preferredLightColorTheme": "Ayu Light", // 浅色主题
   "workbench.iconTheme": "material-icon-theme", // 图标主题
   // 编辑器
   "editor.tabSize": 2, // 缩进大小
@@ -94,7 +94,7 @@
   "explorer.fileNesting.expand": false,
   "explorer.fileNesting.enabled": true,
   "explorer.fileNesting.patterns": {
-    "//": "Last update at 2026/11/19 15:08:53",
+    "//": "Last update at 2026/12/27 13:53:24",
     ".agent": ".agent, .claude, .cline, .codebuddy, .codex, .commandcode, .continue, .crush, .cursor, .factory, .gemini, .goose, .junie, .kilocode, .kiro, .kode, .mcpjam, .mux, .neovate, .opencode, .openhands, .pi, .pochi, .qoder, .qwen, .roo, .trae, .windsurf, .zencoder",
     ".clang-tidy": ".clang-format, .clangd, compile_commands.json",
     ".env": "*.env, .env.*, .envrc, env.d.ts",
@@ -200,12 +200,6 @@
     "*.wat": "$(capture).wasm",
     "*.xaml": "$(capture).xaml.cs",
   },
-  "yaml.disableSchemaDetection": [
-    "**/.github/workflows/*.yml",
-    "**/.github/workflows/*.yaml",
-    "**/.gitea/workflows/*.yml",
-    "**/.gitea/workflows/*.yaml",
-    "**/.forgejo/workflows/*.yml",
-    "**/.forgejo/workflows/*.yaml",
-  ],
+  "editor.gotoLocation.multipleDefinitions": "goto",
+  "update.showReleaseNotes": false,
 }
